@@ -1,0 +1,28 @@
+```JS
+{
+    entites: {
+        users: {
+            1: {
+                info: {
+                    name: "Tester",
+                    email: "testing@borednomore.com",
+                },
+                currentPreferences: {
+                    zip: 94111,
+                    cuisine: ["chinese", "italian", "bbq"],
+                    genres: ["action", "fantasy", "comedy"],
+                    eventType: ["active", "beautysvc", "food"],
+                    streamingSubs: ["hulu", "netflix"]
+                },
+                pastChoices: {
+                    restaurants: ["restaurant1", "restaurant2", "restaurant3"],
+                    events: ["event1", "event2"],
+                    movies: ["movie1", "movie2", "movie3", "movie4"],
+                    streaming: ["hulu", "netflix", "amazon prime"]
+                }
+            }    
+            
+        }
+    }
+}
+```
