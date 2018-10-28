@@ -42,8 +42,19 @@
       modal: false
   },
   session: {
-      errors: ["error1", "error2"]
-      currentUserId: 1
+      errors: ["error1", "error2"],
+      currentUserId: 1,
+      form: {
+        name: "Me",
+        email: "",
+        password: "",
+        location: "",
+        genres: [],
+        cuisines: [],
+        eventTypes: [],
+        subs: []
+    },
+  formStep: 1
   }
 }
 ```
