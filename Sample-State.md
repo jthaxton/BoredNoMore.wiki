@@ -45,6 +45,7 @@
       errors: ["error1", "error2"],
       currentUserId: 1,
       form: {
+        formStep: 1,
         name: "Me",
         email: "",
         password: "",
@@ -54,7 +55,6 @@
         eventTypes: [],
         subs: []
         },
-       formStep: 1
   }
 }
 ```
