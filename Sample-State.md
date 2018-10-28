@@ -53,8 +53,8 @@
         cuisines: [],
         eventTypes: [],
         subs: []
-    },
-  formStep: 1
+        },
+       formStep: 1
   }
 }
 ```
